@@ -1,3 +1,3 @@
 # Olá, Mundo!
-Repositorio criada na aula  Curso em Video Git e Github
+Repositório criado na aula do   Curso em Vídeo Git e Github
 
